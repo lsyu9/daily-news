@@ -1,47 +1,47 @@
 {
-    "updated_at": "2026-11-28 15:17:54",
+    "updated_at": "2026-11-29 14:51:24",
     "news": [
         {
             "source": "CoinDesk",
-            "title": "Kalshi turns to small businesses as legal battles threaten forecasts on sports",
-            "summary": "The prediction market is pitching protection against tariffs, weather and other business risks as courts challenge its ability to offer sports wagers.",
-            "time": "Fri, 27 Nov 2026 13:19:10 +0000",
-            "url": "https://www.coindesk.com/business/2026/11/27/kalshi-turns-to-small-businesses-as-legal-battles-threaten-forecasts-on-sports"
+            "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+            "summary": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.",
+            "time": "Sat, 28 Nov 2026 19:06:11 +0000",
+            "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization"
         },
         {
             "source": "CoinDesk",
-            "title": "Bitcoin 'death cross' is coming. Here's what happened after previous 13.",
-            "summary": "Your day-ahead look for Nov. 27, 2026",
-            "time": "Fri, 27 Nov 2026 12:16:07 +0000",
-            "url": "https://www.coindesk.com/daybook-us/2026/11/27/bitcoin-death-cross-is-coming-here-s-what-happened-after-previous-13"
+            "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+            "summary": "The purchase increased Tether's total holdings by nearly 10% to 41.45 million shares, while its Class A voting stake dropped to 17.9% due to share dilution.",
+            "time": "Sat, 28 Nov 2026 16:01:54 +0000",
+            "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop"
         },
         {
             "source": "CoinDesk",
-            "title": "Bitcoin on course to end seven-week losing streak while trailing stock rebound",
-            "summary": "Bitcoin (BTC) has risen 1.8% since midnight UTC to around $61,600 and is on course to end seven straight weekly losses.",
-            "time": "Fri, 27 Nov 2026 11:45:47 +0000",
-            "url": "https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound"
+            "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
+            "summary": "Bybit’s public account still rests on preliminary 2025 forensic reports. Chief Technology Officer Rockman Zhang said more detail could help attackers like those who hit Binance.",
+            "time": "Sat, 28 Nov 2026 14:00:00 +0000",
+            "url": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it"
         },
         {
             "source": "Hacker News",
-            "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-            "summary": "Article URL: https://unkernel.dev\nComments URL: https://news.ycombinator.com/item?id=50674218\nPoints: 157\n# Comments: 12",
-            "time": "Sat, 28 Nov 2026 03:19:20 +0000",
-            "url": "https://unkernel.dev"
+            "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+            "summary": "Article URL: http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf\nComments URL: https://news.ycombinator.com/item?id=50685334\nPoints: 16\n# Comments: 2",
+            "time": "Sun, 29 Nov 2026 05:43:28 +0000",
+            "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf"
         },
         {
             "source": "Hacker News",
-            "title": "Atari Homebrew Awards Cancelled",
-            "summary": "Article URL: https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/\nComments URL: https://news.ycombinator.com/item?id=50673688\nPoints: 168\n# Comments: 160",
-            "time": "Sat, 28 Nov 2026 02:03:25 +0000",
-            "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/"
+            "title": "Schneier: Recent outages have economic causes",
+            "summary": "Article URL: https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html\nComments URL: https://news.ycombinator.com/item?id=50685303\nPoints: 13\n# Comments: 1",
+            "time": "Sun, 29 Nov 2026 05:35:06 +0000",
+            "url": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html"
         },
         {
             "source": "Hacker News",
-            "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-            "summary": "Article URL: https://research.google/blog/supercharging-transformer-residual-connections/\nComments URL: https://news.ycombinator.com/item?id=50672565\nPoints: 299\n# Comments: 121",
-            "time": "Fri, 27 Nov 2026 23:06:29 +0000",
-            "url": "https://research.google/blog/supercharging-transformer-residual-connections/"
+            "title": "An Update from Lapham's Quarterly",
+            "summary": "Article URL: https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next\nComments URL: https://news.ycombinator.com/item?id=50685172\nPoints: 17\n# Comments: 0",
+            "time": "Sun, 29 Nov 2026 05:08:56 +0000",
+            "url": "https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next"
         }
     ]
 }
