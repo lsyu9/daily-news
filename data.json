@@ -1,47 +1,47 @@
 {
-    "updated_at": "2026-11-29 14:51:24",
+    "updated_at": "2026-11-30 15:35:18",
     "news": [
         {
             "source": "CoinDesk",
-            "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-            "summary": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.",
-            "time": "Sat, 28 Nov 2026 19:06:11 +0000",
-            "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization"
+            "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+            "summary": "The upgrade lets XRP and stablecoin holders fund loans to businesses that brokers vet offchain, and the first lenders are already lined up.",
+            "time": "Mon, 30 Nov 2026 05:13:26 +0000",
+            "url": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger"
         },
         {
             "source": "CoinDesk",
-            "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
-            "summary": "The purchase increased Tether's total holdings by nearly 10% to 41.45 million shares, while its Class A voting stake dropped to 17.9% due to share dilution.",
-            "time": "Sat, 28 Nov 2026 16:01:54 +0000",
-            "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop"
+            "title": "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
+            "summary": "ZEC and HYPE led the majors higher, while South Korean shares jumped nearly 4% after officials agreed to expand a market stabilization fund.",
+            "time": "Mon, 30 Nov 2026 04:15:23 +0000",
+            "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks"
         },
         {
             "source": "CoinDesk",
-            "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
-            "summary": "Bybit’s public account still rests on preliminary 2025 forensic reports. Chief Technology Officer Rockman Zhang said more detail could help attackers like those who hit Binance.",
-            "time": "Sat, 28 Nov 2026 14:00:00 +0000",
-            "url": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it"
+            "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+            "summary": "Deputy head Paulis Iļjenkovs said the A7 network hasn't slowed since its U.S. designation and flagged EU task force strain.",
+            "time": "Sun, 29 Nov 2026 22:37:00 +0000",
+            "url": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says"
         },
         {
             "source": "Hacker News",
-            "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
-            "summary": "Article URL: http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf\nComments URL: https://news.ycombinator.com/item?id=50685334\nPoints: 16\n# Comments: 2",
-            "time": "Sun, 29 Nov 2026 05:43:28 +0000",
-            "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf"
+            "title": "Emulator for Symbolics XL-1200 Lisp machine",
+            "summary": "Article URL: https://unya.github.io/xl1200-emu/\nComments URL: https://news.ycombinator.com/item?id=50695689\nPoints: 20\n# Comments: 1",
+            "time": "Mon, 30 Nov 2026 04:17:15 +0000",
+            "url": "https://unya.github.io/xl1200-emu/"
         },
         {
             "source": "Hacker News",
-            "title": "Schneier: Recent outages have economic causes",
-            "summary": "Article URL: https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html\nComments URL: https://news.ycombinator.com/item?id=50685303\nPoints: 13\n# Comments: 1",
-            "time": "Sun, 29 Nov 2026 05:35:06 +0000",
-            "url": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html"
+            "title": "Sudoku's Hidden Rule",
+            "summary": "Article URL: https://cyrusjavan.com/posts/solving-with-uniqueness/\nComments URL: https://news.ycombinator.com/item?id=50695539\nPoints: 131\n# Comments: 62",
+            "time": "Mon, 30 Nov 2026 03:49:48 +0000",
+            "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/"
         },
         {
             "source": "Hacker News",
-            "title": "An Update from Lapham's Quarterly",
-            "summary": "Article URL: https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next\nComments URL: https://news.ycombinator.com/item?id=50685172\nPoints: 17\n# Comments: 0",
-            "time": "Sun, 29 Nov 2026 05:08:56 +0000",
-            "url": "https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next"
+            "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+            "summary": "Article URL: https://www.umr.io/blog/charlie-munger-harvard-speech\nComments URL: https://news.ycombinator.com/item?id=50694650\nPoints: 62\n# Comments: 10",
+            "time": "Mon, 30 Nov 2026 01:40:11 +0000",
+            "url": "https://www.umr.io/blog/charlie-munger-harvard-speech"
         }
     ]
 }
