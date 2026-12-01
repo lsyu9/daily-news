@@ -1,47 +1,47 @@
 {
-    "updated_at": "2026-11-30 15:35:18",
+    "updated_at": "2026-12-01 23:28:22",
     "news": [
         {
             "source": "CoinDesk",
-            "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
-            "summary": "The upgrade lets XRP and stablecoin holders fund loans to businesses that brokers vet offchain, and the first lenders are already lined up.",
-            "time": "Mon, 30 Nov 2026 05:13:26 +0000",
-            "url": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger"
+            "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
+            "summary": "Ripple’s dollar token, RLUSD, has about 12% more in circulation than World Liberty Financial’s stablecoin, after USD1 lost roughly 258 million tokens in a single day.",
+            "time": "Tue, 01 Dec 2026 15:06:18 +0000",
+            "url": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead"
         },
         {
             "source": "CoinDesk",
-            "title": "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
-            "summary": "ZEC and HYPE led the majors higher, while South Korean shares jumped nearly 4% after officials agreed to expand a market stabilization fund.",
-            "time": "Mon, 30 Nov 2026 04:15:23 +0000",
-            "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks"
+            "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
+            "summary": "Brent Kovar promised investors returns of up to 30% a year from a supposed AI-powered crypto mining business. More than 400 people lost money.",
+            "time": "Tue, 01 Dec 2026 14:05:47 +0000",
+            "url": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme"
         },
         {
             "source": "CoinDesk",
-            "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
-            "summary": "Deputy head Paulis Iļjenkovs said the A7 network hasn't slowed since its U.S. designation and flagged EU task force strain.",
-            "time": "Sun, 29 Nov 2026 22:37:00 +0000",
-            "url": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says"
+            "title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
+            "summary": "The acquisition expands Uphold’s European business serving banks, brokers and fintechs that want to offer tokenized securities and other digital assets.",
+            "time": "Tue, 01 Dec 2026 13:00:00 +0000",
+            "url": "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe"
         },
         {
             "source": "Hacker News",
-            "title": "Emulator for Symbolics XL-1200 Lisp machine",
-            "summary": "Article URL: https://unya.github.io/xl1200-emu/\nComments URL: https://news.ycombinator.com/item?id=50695689\nPoints: 20\n# Comments: 1",
-            "time": "Mon, 30 Nov 2026 04:17:15 +0000",
-            "url": "https://unya.github.io/xl1200-emu/"
+            "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+            "summary": "Article URL: https://hugo0.com/micromorts\nComments URL: https://news.ycombinator.com/item?id=50715275\nPoints: 42\n# Comments: 15",
+            "time": "Tue, 01 Dec 2026 14:13:59 +0000",
+            "url": "https://hugo0.com/micromorts"
         },
         {
             "source": "Hacker News",
-            "title": "Sudoku's Hidden Rule",
-            "summary": "Article URL: https://cyrusjavan.com/posts/solving-with-uniqueness/\nComments URL: https://news.ycombinator.com/item?id=50695539\nPoints: 131\n# Comments: 62",
-            "time": "Mon, 30 Nov 2026 03:49:48 +0000",
-            "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/"
+            "title": "Advent of Code 2026",
+            "summary": "Article URL: https://adventofcode.com/2026\nComments URL: https://news.ycombinator.com/item?id=50714945\nPoints: 272\n# Comments: 119",
+            "time": "Tue, 01 Dec 2026 13:47:57 +0000",
+            "url": "https://adventofcode.com/2026"
         },
         {
             "source": "Hacker News",
-            "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
-            "summary": "Article URL: https://www.umr.io/blog/charlie-munger-harvard-speech\nComments URL: https://news.ycombinator.com/item?id=50694650\nPoints: 62\n# Comments: 10",
-            "time": "Mon, 30 Nov 2026 01:40:11 +0000",
-            "url": "https://www.umr.io/blog/charlie-munger-harvard-speech"
+            "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+            "summary": "Article URL: https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/\nComments URL: https://news.ycombinator.com/item?id=50714812\nPoints: 150\n# Comments: 58",
+            "time": "Tue, 01 Dec 2026 13:36:15 +0000",
+            "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/"
         }
     ]
 }
