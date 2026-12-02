@@ -1,47 +1,47 @@
 {
-    "updated_at": "2026-12-01 23:28:22",
+    "updated_at": "2026-12-03 05:04:42",
     "news": [
         {
             "source": "CoinDesk",
-            "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
-            "summary": "Ripple’s dollar token, RLUSD, has about 12% more in circulation than World Liberty Financial’s stablecoin, after USD1 lost roughly 258 million tokens in a single day.",
-            "time": "Tue, 01 Dec 2026 15:06:18 +0000",
-            "url": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead"
+            "title": "Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
+            "summary": "The company is discussing its options with advisers, including whether to raise fresh capital before going public, according to a source.",
+            "time": "Wed, 02 Dec 2026 19:48:01 +0000",
+            "url": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing"
         },
         {
             "source": "CoinDesk",
-            "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
-            "summary": "Brent Kovar promised investors returns of up to 30% a year from a supposed AI-powered crypto mining business. More than 400 people lost money.",
-            "time": "Tue, 01 Dec 2026 14:05:47 +0000",
-            "url": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme"
+            "title": "California calls out Kalshi as illegal gambling operation in latest state lawsuit",
+            "summary": "The U.S. prediction markets have been bracing against a storm of state suits as the firms have been ordered to shutter in several jurisdictions.",
+            "time": "Wed, 02 Dec 2026 19:41:58 +0000",
+            "url": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit"
         },
         {
             "source": "CoinDesk",
-            "title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
-            "summary": "The acquisition expands Uphold’s European business serving banks, brokers and fintechs that want to offer tokenized securities and other digital assets.",
-            "time": "Tue, 01 Dec 2026 13:00:00 +0000",
-            "url": "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe"
+            "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
+            "summary": "While Binance says it has replaced the stolen assets and restored withdrawals, its SAFU emergency fund remains below the $1 billion target.",
+            "time": "Wed, 02 Dec 2026 16:54:36 +0000",
+            "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open"
         },
         {
             "source": "Hacker News",
-            "title": "Micromorts – visualizing your chances of dying doing everyday activities",
-            "summary": "Article URL: https://hugo0.com/micromorts\nComments URL: https://news.ycombinator.com/item?id=50715275\nPoints: 42\n# Comments: 15",
-            "time": "Tue, 01 Dec 2026 14:13:59 +0000",
-            "url": "https://hugo0.com/micromorts"
+            "title": "How we secure Figma's multiplayer agent platform",
+            "summary": "Article URL: https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/\nComments URL: https://news.ycombinator.com/item?id=50735274\nPoints: 6\n# Comments: 1",
+            "time": "Wed, 02 Dec 2026 20:11:39 +0000",
+            "url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/"
         },
         {
             "source": "Hacker News",
-            "title": "Advent of Code 2026",
-            "summary": "Article URL: https://adventofcode.com/2026\nComments URL: https://news.ycombinator.com/item?id=50714945\nPoints: 272\n# Comments: 119",
-            "time": "Tue, 01 Dec 2026 13:47:57 +0000",
-            "url": "https://adventofcode.com/2026"
+            "title": "A counterexample to the invariant subspace problem [pdf]",
+            "summary": "Article URL: https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf\nComments URL: https://news.ycombinator.com/item?id=50734752\nPoints: 6\n# Comments: 0",
+            "time": "Wed, 02 Dec 2026 19:42:49 +0000",
+            "url": "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf"
         },
         {
             "source": "Hacker News",
-            "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
-            "summary": "Article URL: https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/\nComments URL: https://news.ycombinator.com/item?id=50714812\nPoints: 150\n# Comments: 58",
-            "time": "Tue, 01 Dec 2026 13:36:15 +0000",
-            "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/"
+            "title": "What to Make of the NSA Advisory",
+            "summary": "Article URL: https://words.filippo.io/nsa-advisory/\nComments URL: https://news.ycombinator.com/item?id=50734452\nPoints: 116\n# Comments: 26",
+            "time": "Wed, 02 Dec 2026 19:24:41 +0000",
+            "url": "https://words.filippo.io/nsa-advisory/"
         }
     ]
 }
