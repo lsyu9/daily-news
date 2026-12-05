@@ -1,47 +1,47 @@
 {
-    "updated_at": "2026-12-04 08:43:15",
+    "updated_at": "2026-12-05 15:06:47",
     "news": [
         {
             "source": "CoinDesk",
-            "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
-            "summary": "\"We are making the availability of post-quantum signatures in Bitcoin our top priority,\" said a group of Bitcoin Core developers.",
-            "time": "Thu, 03 Dec 2026 21:42:27 +0000",
-            "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027"
+            "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+            "summary": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices.",
+            "time": "Sat, 05 Dec 2026 02:11:09 +0000",
+            "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
         },
         {
             "source": "CoinDesk",
-            "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
-            "summary": "The U.S. derivatives regulator has historically only dealt with institutions but is now proposing protections for regular people's direct financial exposure.",
-            "time": "Thu, 03 Dec 2026 18:27:37 +0000",
-            "url": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets"
+            "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+            "summary": "The crypto asset manager says its institutional borrowers have all been responsive so far.",
+            "time": "Sat, 05 Dec 2026 01:33:03 +0000",
+            "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says"
         },
         {
             "source": "CoinDesk",
-            "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
-            "summary": "Cryptographers and industry leaders emphasized that blockchain assets face no immediate threat, viewing Thursday's selloff as an overreaction.",
-            "time": "Thu, 03 Dec 2026 17:03:38 +0000",
-            "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk"
+            "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+            "summary": "Trump Media twice announced that Anchorage would safeguard its bitcoin. The crypto bank says it never provided custody services to the company.",
+            "time": "Fri, 04 Dec 2026 23:59:34 +0000",
+            "url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings"
         },
         {
             "source": "Hacker News",
-            "title": "Personal Finance in Claude",
-            "summary": "Article URL: https://claude.com/resources/articles/introducing-personal-finance-in-claude\nComments URL: https://news.ycombinator.com/item?id=50754549\nPoints: 17\n# Comments: 24",
-            "time": "Fri, 04 Dec 2026 00:23:05 +0000",
-            "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude"
+            "title": "Pipedream Cybersecurity Incident",
+            "summary": "Article URL: https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE\nComments URL: https://news.ycombinator.com/item?id=50770684\nPoints: 8\n# Comments: 1",
+            "time": "Sat, 05 Dec 2026 05:43:42 +0000",
+            "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE"
         },
         {
             "source": "Hacker News",
-            "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal",
-            "summary": "Article URL: https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/\nComments URL: https://news.ycombinator.com/item?id=50754174\nPoint...",
-            "time": "Thu, 03 Dec 2026 23:44:49 +0000",
-            "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/"
+            "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+            "summary": "Article URL: https://bspicesim.com/\nComments URL: https://news.ycombinator.com/item?id=50770393\nPoints: 40\n# Comments: 12",
+            "time": "Sat, 05 Dec 2026 04:52:49 +0000",
+            "url": "https://bspicesim.com/"
         },
         {
             "source": "Hacker News",
-            "title": "Video-rate wavefront capture and replay: toward holographic telepresence",
-            "summary": "Article URL: https://www.oejournal.org/oea/article/doi/10.29026/oea.2026.260001\nComments URL: https://news.ycombinator.com/item?id=50753330\nPoints: 11\n# Comments: 4",
-            "time": "Thu, 03 Dec 2026 22:22:58 +0000",
-            "url": "https://www.oejournal.org/oea/article/doi/10.29026/oea.2026.260001"
+            "title": "What broke when I enabled PQC for Git and SSH",
+            "summary": "Article URL: https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f\nComments URL: https://news.ycombinator.com/item?id=50770294\nPoints: 53\n# Comments: 11",
+            "time": "Sat, 05 Dec 2026 04:34:53 +0000",
+            "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f"
         }
     ]
 }
