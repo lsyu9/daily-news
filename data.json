@@ -1,47 +1,47 @@
 {
-    "updated_at": "2026-12-05 15:06:47",
+    "updated_at": "2026-12-06 14:55:54",
     "news": [
         {
             "source": "CoinDesk",
-            "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
-            "summary": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices.",
-            "time": "Sat, 05 Dec 2026 02:11:09 +0000",
-            "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
+            "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+            "summary": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
+            "time": "Sat, 05 Dec 2026 17:56:00 +0000",
+            "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
         },
         {
             "source": "CoinDesk",
-            "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
-            "summary": "The crypto asset manager says its institutional borrowers have all been responsive so far.",
-            "time": "Sat, 05 Dec 2026 01:33:03 +0000",
-            "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says"
+            "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+            "summary": "The crackdown comes as annual inflation reaches 80% and the rial weakens past 3 million per dollar.",
+            "time": "Sat, 05 Dec 2026 16:10:48 +0000",
+            "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar"
         },
         {
             "source": "CoinDesk",
-            "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
-            "summary": "Trump Media twice announced that Anchorage would safeguard its bitcoin. The crypto bank says it never provided custody services to the company.",
-            "time": "Fri, 04 Dec 2026 23:59:34 +0000",
-            "url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings"
+            "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+            "summary": "The Treasury alleges MEXC facilitated at least $16 billion in illicit transactions over five years.",
+            "time": "Sat, 05 Dec 2026 14:28:51 +0000",
+            "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns"
         },
         {
             "source": "Hacker News",
-            "title": "Pipedream Cybersecurity Incident",
-            "summary": "Article URL: https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE\nComments URL: https://news.ycombinator.com/item?id=50770684\nPoints: 8\n# Comments: 1",
-            "time": "Sat, 05 Dec 2026 05:43:42 +0000",
-            "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE"
+            "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+            "summary": "Article URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94\nComments URL: https://news.ycombinator.com/item?id=50781297\nPoints: 28\n# Comments: 4",
+            "time": "Sun, 06 Dec 2026 05:37:18 +0000",
+            "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
         },
         {
             "source": "Hacker News",
-            "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
-            "summary": "Article URL: https://bspicesim.com/\nComments URL: https://news.ycombinator.com/item?id=50770393\nPoints: 40\n# Comments: 12",
-            "time": "Sat, 05 Dec 2026 04:52:49 +0000",
-            "url": "https://bspicesim.com/"
+            "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
+            "summary": "Article URL: https://polyproto.org/blog/2026/12/04/pqc-situation/\nComments URL: https://news.ycombinator.com/item?id=50781274\nPoints: 6\n# Comments: 1",
+            "time": "Sun, 06 Dec 2026 05:32:56 +0000",
+            "url": "https://polyproto.org/blog/2026/12/04/pqc-situation/"
         },
         {
             "source": "Hacker News",
-            "title": "What broke when I enabled PQC for Git and SSH",
-            "summary": "Article URL: https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f\nComments URL: https://news.ycombinator.com/item?id=50770294\nPoints: 53\n# Comments: 11",
-            "time": "Sat, 05 Dec 2026 04:34:53 +0000",
-            "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f"
+            "title": "Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
+            "summary": "Article URL: https://github.com/csa7mdm/a2a-gateway\nComments URL: https://news.ycombinator.com/item?id=50781207\nPoints: 4\n# Comments: 0",
+            "time": "Sun, 06 Dec 2026 05:17:00 +0000",
+            "url": "https://github.com/csa7mdm/a2a-gateway"
         }
     ]
 }
