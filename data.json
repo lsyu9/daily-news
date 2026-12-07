@@ -1,47 +1,26 @@
 {
-    "updated_at": "2026-12-06 14:55:54",
+    "updated_at": "2026-12-07 15:30:15",
     "news": [
         {
-            "source": "CoinDesk",
-            "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
-            "summary": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
-            "time": "Sat, 05 Dec 2026 17:56:00 +0000",
-            "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
-        },
-        {
-            "source": "CoinDesk",
-            "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
-            "summary": "The crackdown comes as annual inflation reaches 80% and the rial weakens past 3 million per dollar.",
-            "time": "Sat, 05 Dec 2026 16:10:48 +0000",
-            "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar"
-        },
-        {
-            "source": "CoinDesk",
-            "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
-            "summary": "The Treasury alleges MEXC facilitated at least $16 billion in illicit transactions over five years.",
-            "time": "Sat, 05 Dec 2026 14:28:51 +0000",
-            "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns"
+            "source": "Hacker News",
+            "title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
+            "summary": "Article URL: https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246\nComments URL: https://news.ycombinator.com/item?id=5079085...",
+            "time": "Mon, 07 Dec 2026 03:57:18 +0000",
+            "url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246"
         },
         {
             "source": "Hacker News",
-            "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-            "summary": "Article URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94\nComments URL: https://news.ycombinator.com/item?id=50781297\nPoints: 28\n# Comments: 4",
-            "time": "Sun, 06 Dec 2026 05:37:18 +0000",
-            "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
+            "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+            "summary": "Article URL: https://chetaslua.github.io/pelican-ride/\nComments URL: https://news.ycombinator.com/item?id=50790743\nPoints: 355\n# Comments: 79",
+            "time": "Mon, 07 Dec 2026 03:41:28 +0000",
+            "url": "https://chetaslua.github.io/pelican-ride/"
         },
         {
             "source": "Hacker News",
-            "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
-            "summary": "Article URL: https://polyproto.org/blog/2026/12/04/pqc-situation/\nComments URL: https://news.ycombinator.com/item?id=50781274\nPoints: 6\n# Comments: 1",
-            "time": "Sun, 06 Dec 2026 05:32:56 +0000",
-            "url": "https://polyproto.org/blog/2026/12/04/pqc-situation/"
-        },
-        {
-            "source": "Hacker News",
-            "title": "Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
-            "summary": "Article URL: https://github.com/csa7mdm/a2a-gateway\nComments URL: https://news.ycombinator.com/item?id=50781207\nPoints: 4\n# Comments: 0",
-            "time": "Sun, 06 Dec 2026 05:17:00 +0000",
-            "url": "https://github.com/csa7mdm/a2a-gateway"
+            "title": "FreeCAD 26.3 released, moving to three releases a year",
+            "summary": "Article URL: https://github.com/FreeCAD/FreeCAD/releases/tag/26.3\nComments URL: https://news.ycombinator.com/item?id=50790663\nPoints: 73\n# Comments: 29",
+            "time": "Mon, 07 Dec 2026 03:31:52 +0000",
+            "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3"
         }
     ]
 }
