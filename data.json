@@ -1,26 +1,26 @@
 {
-    "updated_at": "2026-12-07 15:30:15",
+    "updated_at": "2026-12-08 18:36:15",
     "news": [
         {
             "source": "Hacker News",
-            "title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
-            "summary": "Article URL: https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246\nComments URL: https://news.ycombinator.com/item?id=5079085...",
-            "time": "Mon, 07 Dec 2026 03:57:18 +0000",
-            "url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246"
+            "title": "Ten years ago I asked HN for help",
+            "summary": "2016: https://news.ycombinator.com/item?id=131341832018: https://news.ycombinator.com/item?id=1774568810 years ago today, I posted on here because I didn't know what else to do. I graduated with a sof...",
+            "time": "Tue, 08 Dec 2026 08:17:34 +0000",
+            "url": "https://news.ycombinator.com/item?id=50805617"
         },
         {
             "source": "Hacker News",
-            "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-            "summary": "Article URL: https://chetaslua.github.io/pelican-ride/\nComments URL: https://news.ycombinator.com/item?id=50790743\nPoints: 355\n# Comments: 79",
-            "time": "Mon, 07 Dec 2026 03:41:28 +0000",
-            "url": "https://chetaslua.github.io/pelican-ride/"
+            "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+            "summary": "Article URL: https://carol-lyh.github.io/Jeveration/\nComments URL: https://news.ycombinator.com/item?id=50805459\nPoints: 14\n# Comments: 2",
+            "time": "Tue, 08 Dec 2026 07:54:20 +0000",
+            "url": "https://carol-lyh.github.io/Jeveration/"
         },
         {
             "source": "Hacker News",
-            "title": "FreeCAD 26.3 released, moving to three releases a year",
-            "summary": "Article URL: https://github.com/FreeCAD/FreeCAD/releases/tag/26.3\nComments URL: https://news.ycombinator.com/item?id=50790663\nPoints: 73\n# Comments: 29",
-            "time": "Mon, 07 Dec 2026 03:31:52 +0000",
-            "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3"
+            "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+            "summary": "Article URL: https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593\nComments URL: https://news.ycombinator.com/item?id=50805124\nPoints: 0\n# Comments: 0",
+            "time": "Tue, 08 Dec 2026 07:00:38 +0000",
+            "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593"
         }
     ]
 }
