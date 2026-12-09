@@ -1,26 +1,26 @@
 {
-    "updated_at": "2026-12-08 18:36:15",
+    "updated_at": "2026-12-09 18:47:31",
     "news": [
         {
             "source": "Hacker News",
-            "title": "Ten years ago I asked HN for help",
-            "summary": "2016: https://news.ycombinator.com/item?id=131341832018: https://news.ycombinator.com/item?id=1774568810 years ago today, I posted on here because I didn't know what else to do. I graduated with a sof...",
-            "time": "Tue, 08 Dec 2026 08:17:34 +0000",
-            "url": "https://news.ycombinator.com/item?id=50805617"
+            "title": "We Are All Playable Characters",
+            "summary": "Article URL: https://asteriskmag.com/issues/16/we-are-all-playable-characters\nComments URL: https://news.ycombinator.com/item?id=50820041\nPoints: 10\n# Comments: 1",
+            "time": "Wed, 09 Dec 2026 08:25:08 +0000",
+            "url": "https://asteriskmag.com/issues/16/we-are-all-playable-characters"
         },
         {
             "source": "Hacker News",
-            "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
-            "summary": "Article URL: https://carol-lyh.github.io/Jeveration/\nComments URL: https://news.ycombinator.com/item?id=50805459\nPoints: 14\n# Comments: 2",
-            "time": "Tue, 08 Dec 2026 07:54:20 +0000",
-            "url": "https://carol-lyh.github.io/Jeveration/"
+            "title": "The Intel 8087 chip: logarithm algorithms",
+            "summary": "Article URL: http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html\nComments URL: https://news.ycombinator.com/item?id=50819142\nPoints: 65\n# Comments: 12",
+            "time": "Wed, 09 Dec 2026 06:28:47 +0000",
+            "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html"
         },
         {
             "source": "Hacker News",
-            "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
-            "summary": "Article URL: https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593\nComments URL: https://news.ycombinator.com/item?id=50805124\nPoints: 0\n# Comments: 0",
-            "time": "Tue, 08 Dec 2026 07:00:38 +0000",
-            "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593"
+            "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+            "summary": "Article URL: https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/\nComments URL: https://news.ycombinator.com/item?id=50818663\nPoints: 139\n# Commen...",
+            "time": "Wed, 09 Dec 2026 05:08:06 +0000",
+            "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/"
         }
     ]
 }
