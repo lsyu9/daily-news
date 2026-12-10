@@ -1,26 +1,26 @@
 {
-    "updated_at": "2026-12-09 18:47:31",
+    "updated_at": "2026-12-10 21:59:56",
     "news": [
         {
             "source": "Hacker News",
-            "title": "We Are All Playable Characters",
-            "summary": "Article URL: https://asteriskmag.com/issues/16/we-are-all-playable-characters\nComments URL: https://news.ycombinator.com/item?id=50820041\nPoints: 10\n# Comments: 1",
-            "time": "Wed, 09 Dec 2026 08:25:08 +0000",
-            "url": "https://asteriskmag.com/issues/16/we-are-all-playable-characters"
+            "title": "Qwen-SVG",
+            "summary": "Article URL: https://github.com/QwenLM/Qwen-SVG\nComments URL: https://news.ycombinator.com/item?id=50837516\nPoints: 79\n# Comments: 17",
+            "time": "Thu, 10 Dec 2026 12:50:21 +0000",
+            "url": "https://github.com/QwenLM/Qwen-SVG"
         },
         {
             "source": "Hacker News",
-            "title": "The Intel 8087 chip: logarithm algorithms",
-            "summary": "Article URL: http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html\nComments URL: https://news.ycombinator.com/item?id=50819142\nPoints: 65\n# Comments: 12",
-            "time": "Wed, 09 Dec 2026 06:28:47 +0000",
-            "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html"
+            "title": "Programming Vehicles in Games",
+            "summary": "Article URL: https://wassimulator.com/blog/programming-vehicles-in-games\nComments URL: https://news.ycombinator.com/item?id=50837498\nPoints: 24\n# Comments: 3",
+            "time": "Thu, 10 Dec 2026 12:48:51 +0000",
+            "url": "https://wassimulator.com/blog/programming-vehicles-in-games"
         },
         {
             "source": "Hacker News",
-            "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-            "summary": "Article URL: https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/\nComments URL: https://news.ycombinator.com/item?id=50818663\nPoints: 139\n# Commen...",
-            "time": "Wed, 09 Dec 2026 05:08:06 +0000",
-            "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/"
+            "title": "Unpatched Critical Vulnerabilities in Orjson",
+            "summary": "Article URL: https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/\nComments URL: https://news.ycombinator.com/item?id=50837317\nPoints: 6\n# Comments: 0",
+            "time": "Thu, 10 Dec 2026 12:32:16 +0000",
+            "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
         }
     ]
 }
