@@ -1,26 +1,26 @@
 {
-    "updated_at": "2026-12-10 21:59:56",
+    "updated_at": "2026-12-11 22:35:28",
     "news": [
         {
             "source": "Hacker News",
-            "title": "Qwen-SVG",
-            "summary": "Article URL: https://github.com/QwenLM/Qwen-SVG\nComments URL: https://news.ycombinator.com/item?id=50837516\nPoints: 79\n# Comments: 17",
-            "time": "Thu, 10 Dec 2026 12:50:21 +0000",
-            "url": "https://github.com/QwenLM/Qwen-SVG"
+            "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+            "summary": "Article URL: https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants\nComments URL: https://news.ycombinator.com/item?id=50852005\nPoints: 641\n# Comments: 249",
+            "time": "Fri, 11 Dec 2026 12:28:05 +0000",
+            "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
         },
         {
             "source": "Hacker News",
-            "title": "Programming Vehicles in Games",
-            "summary": "Article URL: https://wassimulator.com/blog/programming-vehicles-in-games\nComments URL: https://news.ycombinator.com/item?id=50837498\nPoints: 24\n# Comments: 3",
-            "time": "Thu, 10 Dec 2026 12:48:51 +0000",
-            "url": "https://wassimulator.com/blog/programming-vehicles-in-games"
+            "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+            "summary": "Article URL: https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/\nComments URL: https://news.ycombinator.com/item?id=50851912\nPoints: 203\n# Comments: 72",
+            "time": "Fri, 11 Dec 2026 12:16:48 +0000",
+            "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/"
         },
         {
             "source": "Hacker News",
-            "title": "Unpatched Critical Vulnerabilities in Orjson",
-            "summary": "Article URL: https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/\nComments URL: https://news.ycombinator.com/item?id=50837317\nPoints: 6\n# Comments: 0",
-            "time": "Thu, 10 Dec 2026 12:32:16 +0000",
-            "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
+            "title": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
+            "summary": "Article URL: https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/\nComments URL: https://news.ycombinator.com/item?id=50850750\nPoints: 163\n# Comments: 80",
+            "time": "Fri, 11 Dec 2026 09:42:28 +0000",
+            "url": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/"
         }
     ]
 }
