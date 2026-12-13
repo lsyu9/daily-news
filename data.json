@@ -1,26 +1,26 @@
 {
-    "updated_at": "2026-12-12 22:25:14",
+    "updated_at": "2026-12-13 20:53:01",
     "news": [
         {
             "source": "Hacker News",
-            "title": "Which UK city leaves you with the most money after rent?",
-            "summary": "Article URL: https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026\nComments URL: https://news.ycombinator.com/item?id=50865159\nPoints: 10\n# Comments: 4",
-            "time": "Sat, 12 Dec 2026 12:44:34 +0000",
-            "url": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026"
+            "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+            "summary": "Article URL: https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat\nComments URL: https://news.ycombinator.com/item?id=50875205\nPoints: 11\n# Comments...",
+            "time": "Sun, 13 Dec 2026 11:30:43 +0000",
+            "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat"
         },
         {
             "source": "Hacker News",
-            "title": "What the Old Internet Was and Why It Was Better",
-            "summary": "Article URL: https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html\nComments URL: https://news.ycombinator.com/item?id=50864711\nPoints: 24\n# Comments: 15",
-            "time": "Sat, 12 Dec 2026 11:29:24 +0000",
-            "url": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html"
+            "title": "Disappearing White Christmas",
+            "summary": "Article URL: https://www.adriankrebs.ch/blog/white-christmas/\nComments URL: https://news.ycombinator.com/item?id=50874752\nPoints: 26\n# Comments: 19",
+            "time": "Sun, 13 Dec 2026 10:33:27 +0000",
+            "url": "https://www.adriankrebs.ch/blog/white-christmas/"
         },
         {
             "source": "Hacker News",
-            "title": "Majority of proposed data centres in Texas do not have customers",
-            "summary": "Article URL: https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914\nComments URL: https://news.ycombinator.com/item?id=50864702\nPoints: 38\n# Comments: 15",
-            "time": "Sat, 12 Dec 2026 11:27:47 +0000",
-            "url": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914"
+            "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+            "summary": "Article URL: https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html\nComments URL: https://news.ycombinator.com/item?id=50874099\nPoints: 19\n# Comments: 0",
+            "time": "Sun, 13 Dec 2026 08:54:24 +0000",
+            "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html"
         }
     ]
 }
