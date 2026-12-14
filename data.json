@@ -1,26 +1,26 @@
 {
-    "updated_at": "2026-12-13 20:53:01",
+    "updated_at": "2026-12-14 21:31:11",
     "news": [
         {
             "source": "Hacker News",
-            "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
-            "summary": "Article URL: https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat\nComments URL: https://news.ycombinator.com/item?id=50875205\nPoints: 11\n# Comments...",
-            "time": "Sun, 13 Dec 2026 11:30:43 +0000",
-            "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat"
+            "title": "DeepSeek-v4.1-Flash-1214",
+            "summary": "Article URL: https://api-docs.deepseek.com/zh-cn/updates/\nComments URL: https://news.ycombinator.com/item?id=50889013\nPoints: 222\n# Comments: 85",
+            "time": "Mon, 14 Dec 2026 12:40:17 +0000",
+            "url": "https://api-docs.deepseek.com/zh-cn/updates/"
         },
         {
             "source": "Hacker News",
-            "title": "Disappearing White Christmas",
-            "summary": "Article URL: https://www.adriankrebs.ch/blog/white-christmas/\nComments URL: https://news.ycombinator.com/item?id=50874752\nPoints: 26\n# Comments: 19",
-            "time": "Sun, 13 Dec 2026 10:33:27 +0000",
-            "url": "https://www.adriankrebs.ch/blog/white-christmas/"
+            "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+            "summary": "Article URL: https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/\nComments URL: https://news.ycombinator.com/item?id=50888828\nPoints: 11\n# Comments...",
+            "time": "Mon, 14 Dec 2026 12:20:10 +0000",
+            "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/"
         },
         {
             "source": "Hacker News",
-            "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
-            "summary": "Article URL: https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html\nComments URL: https://news.ycombinator.com/item?id=50874099\nPoints: 19\n# Comments: 0",
-            "time": "Sun, 13 Dec 2026 08:54:24 +0000",
-            "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html"
+            "title": "Show HN: Clackety – Mechanical keyboard sounds for the web",
+            "summary": "I used this in https://classy.md initially and thought I'd reuse it in other places.Kind of silly, but it helps me get in the zone when I'm writing.\n\nComments URL: https://news.ycombinator.com/item?id...",
+            "time": "Mon, 14 Dec 2026 12:19:32 +0000",
+            "url": "https://clackety.hunvreus.workers.dev/"
         }
     ]
 }
