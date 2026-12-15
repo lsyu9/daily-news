@@ -1,26 +1,26 @@
 {
-    "updated_at": "2026-12-14 21:31:11",
+    "updated_at": "2026-12-16 03:11:48",
     "news": [
         {
             "source": "Hacker News",
-            "title": "DeepSeek-v4.1-Flash-1214",
-            "summary": "Article URL: https://api-docs.deepseek.com/zh-cn/updates/\nComments URL: https://news.ycombinator.com/item?id=50889013\nPoints: 222\n# Comments: 85",
-            "time": "Mon, 14 Dec 2026 12:40:17 +0000",
-            "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+            "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+            "summary": "I'm probably not alone in sitting through lots of demos of vibecoded internal toolsThings to automate certain repetitive workflows, etc... and every demo ends like \"here's where you can download it\"Bu...",
+            "time": "Tue, 15 Dec 2026 18:02:09 +0000",
+            "url": "https://news.ycombinator.com/item?id=50908326"
         },
         {
             "source": "Hacker News",
-            "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-            "summary": "Article URL: https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/\nComments URL: https://news.ycombinator.com/item?id=50888828\nPoints: 11\n# Comments...",
-            "time": "Mon, 14 Dec 2026 12:20:10 +0000",
-            "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/"
+            "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+            "summary": "Article URL: https://github.com/rfgplk/fibmalloc\nComments URL: https://news.ycombinator.com/item?id=50907779\nPoints: 64\n# Comments: 17",
+            "time": "Tue, 15 Dec 2026 17:26:23 +0000",
+            "url": "https://github.com/rfgplk/fibmalloc"
         },
         {
             "source": "Hacker News",
-            "title": "Show HN: Clackety – Mechanical keyboard sounds for the web",
-            "summary": "I used this in https://classy.md initially and thought I'd reuse it in other places.Kind of silly, but it helps me get in the zone when I'm writing.\n\nComments URL: https://news.ycombinator.com/item?id...",
-            "time": "Mon, 14 Dec 2026 12:19:32 +0000",
-            "url": "https://clackety.hunvreus.workers.dev/"
+            "title": "Windows testing 2 new sub system NtBasic and TrustedApp",
+            "summary": "Article URL: https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/\nComments URL: https://news.ycombinator.com/item?id=50907564\nPoints: 18\n# Comments: 11",
+            "time": "Tue, 15 Dec 2026 17:11:48 +0000",
+            "url": "https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/"
         }
     ]
 }
