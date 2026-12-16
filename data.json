@@ -1,26 +1,26 @@
 {
-    "updated_at": "2026-12-16 03:11:48",
+    "updated_at": "2026-12-16 19:31:53",
     "news": [
         {
             "source": "Hacker News",
-            "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-            "summary": "I'm probably not alone in sitting through lots of demos of vibecoded internal toolsThings to automate certain repetitive workflows, etc... and every demo ends like \"here's where you can download it\"Bu...",
-            "time": "Tue, 15 Dec 2026 18:02:09 +0000",
-            "url": "https://news.ycombinator.com/item?id=50908326"
+            "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+            "summary": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/\nComments URL: https://news.ycombinator.com/item?id=50917761\nPoints: 44\n# Comments: 12",
+            "time": "Wed, 16 Dec 2026 11:02:32 +0000",
+            "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/"
         },
         {
             "source": "Hacker News",
-            "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-            "summary": "Article URL: https://github.com/rfgplk/fibmalloc\nComments URL: https://news.ycombinator.com/item?id=50907779\nPoints: 64\n# Comments: 17",
-            "time": "Tue, 15 Dec 2026 17:26:23 +0000",
-            "url": "https://github.com/rfgplk/fibmalloc"
+            "title": "Pwned Rewind: Your Data Breach History in Review",
+            "summary": "Article URL: https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/\nComments URL: https://news.ycombinator.com/item?id=50917420\nPoints: 10\n# Comments: 1",
+            "time": "Wed, 16 Dec 2026 10:19:51 +0000",
+            "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/"
         },
         {
             "source": "Hacker News",
-            "title": "Windows testing 2 new sub system NtBasic and TrustedApp",
-            "summary": "Article URL: https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/\nComments URL: https://news.ycombinator.com/item?id=50907564\nPoints: 18\n# Comments: 11",
-            "time": "Tue, 15 Dec 2026 17:11:48 +0000",
-            "url": "https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/"
+            "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+            "summary": "Article URL: https://cloud-lab-lovis.vercel.app\nComments URL: https://news.ycombinator.com/item?id=50917360\nPoints: 45\n# Comments: 7",
+            "time": "Wed, 16 Dec 2026 10:14:21 +0000",
+            "url": "https://cloud-lab-lovis.vercel.app"
         }
     ]
 }
