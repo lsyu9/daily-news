@@ -1,26 +1,26 @@
 {
-    "updated_at": "2026-12-16 19:31:53",
+    "updated_at": "2026-12-17 13:26:37",
     "news": [
         {
             "source": "Hacker News",
-            "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-            "summary": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/\nComments URL: https://news.ycombinator.com/item?id=50917761\nPoints: 44\n# Comments: 12",
-            "time": "Wed, 16 Dec 2026 11:02:32 +0000",
-            "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/"
+            "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+            "summary": "Article URL: https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/\nComments URL: https://news.ycombinator.com/item?id=50930674\nPoints: 17\n# Comments: 3",
+            "time": "Thu, 17 Dec 2026 04:20:49 +0000",
+            "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/"
         },
         {
             "source": "Hacker News",
-            "title": "Pwned Rewind: Your Data Breach History in Review",
-            "summary": "Article URL: https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/\nComments URL: https://news.ycombinator.com/item?id=50917420\nPoints: 10\n# Comments: 1",
-            "time": "Wed, 16 Dec 2026 10:19:51 +0000",
-            "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/"
+            "title": "A woman buried in France 23k years ago carried Siberian DNA",
+            "summary": "Article URL: https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635\nComments URL: https://news.ycombinato...",
+            "time": "Thu, 17 Dec 2026 01:49:38 +0000",
+            "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635"
         },
         {
             "source": "Hacker News",
-            "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-            "summary": "Article URL: https://cloud-lab-lovis.vercel.app\nComments URL: https://news.ycombinator.com/item?id=50917360\nPoints: 45\n# Comments: 7",
-            "time": "Wed, 16 Dec 2026 10:14:21 +0000",
-            "url": "https://cloud-lab-lovis.vercel.app"
+            "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+            "summary": "Article URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x\nComments URL: https://news.ycombinator.com/item?id=50928992\nPoints: 99\n# Comments: 12",
+            "time": "Thu, 17 Dec 2026 01:12:08 +0000",
+            "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x"
         }
     ]
 }
