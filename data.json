@@ -1,26 +1,26 @@
 {
-    "updated_at": "2026-12-17 13:26:37",
+    "updated_at": "2026-12-18 12:51:41",
     "news": [
         {
             "source": "Hacker News",
-            "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-            "summary": "Article URL: https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/\nComments URL: https://news.ycombinator.com/item?id=50930674\nPoints: 17\n# Comments: 3",
-            "time": "Thu, 17 Dec 2026 04:20:49 +0000",
-            "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/"
+            "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+            "summary": "Article URL: https://arxiv.org/abs/2612.26424\nComments URL: https://news.ycombinator.com/item?id=50946331\nPoints: 19\n# Comments: 0",
+            "time": "Fri, 18 Dec 2026 02:53:49 +0000",
+            "url": "https://arxiv.org/abs/2612.26424"
         },
         {
             "source": "Hacker News",
-            "title": "A woman buried in France 23k years ago carried Siberian DNA",
-            "summary": "Article URL: https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635\nComments URL: https://news.ycombinato...",
-            "time": "Thu, 17 Dec 2026 01:49:38 +0000",
-            "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635"
+            "title": "GCC, Clang and Rust string sorting is quadratically slow",
+            "summary": "Article URL: https://github.com/tczajka/slow-sort\nComments URL: https://news.ycombinator.com/item?id=50946046\nPoints: 8\n# Comments: 3",
+            "time": "Fri, 18 Dec 2026 02:14:33 +0000",
+            "url": "https://github.com/tczajka/slow-sort"
         },
         {
             "source": "Hacker News",
-            "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-            "summary": "Article URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x\nComments URL: https://news.ycombinator.com/item?id=50928992\nPoints: 99\n# Comments: 12",
-            "time": "Thu, 17 Dec 2026 01:12:08 +0000",
-            "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x"
+            "title": "Mathocalypse Tracker",
+            "summary": "Article URL: https://defensesindepth.bio/mathocalypse-tracker/\nComments URL: https://news.ycombinator.com/item?id=50945279\nPoints: 94\n# Comments: 76",
+            "time": "Fri, 18 Dec 2026 00:33:39 +0000",
+            "url": "https://defensesindepth.bio/mathocalypse-tracker/"
         }
     ]
 }
