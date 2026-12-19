@@ -1,26 +1,26 @@
 {
-    "updated_at": "2026-12-18 12:51:41",
+    "updated_at": "2026-12-19 12:43:15",
     "news": [
         {
             "source": "Hacker News",
-            "title": "Formally Verifying Signal's Security at the Machine-Code Level",
-            "summary": "Article URL: https://arxiv.org/abs/2612.26424\nComments URL: https://news.ycombinator.com/item?id=50946331\nPoints: 19\n# Comments: 0",
-            "time": "Fri, 18 Dec 2026 02:53:49 +0000",
-            "url": "https://arxiv.org/abs/2612.26424"
+            "title": "Ask HN: How can one help improve open models?",
+            "summary": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?\n\nComments URL: https://news.ycombinator.com/item?id=50960937\nPoints: 62\n# Comments:...",
+            "time": "Sat, 19 Dec 2026 03:07:18 +0000",
+            "url": "https://news.ycombinator.com/item?id=50960937"
         },
         {
             "source": "Hacker News",
-            "title": "GCC, Clang and Rust string sorting is quadratically slow",
-            "summary": "Article URL: https://github.com/tczajka/slow-sort\nComments URL: https://news.ycombinator.com/item?id=50946046\nPoints: 8\n# Comments: 3",
-            "time": "Fri, 18 Dec 2026 02:14:33 +0000",
-            "url": "https://github.com/tczajka/slow-sort"
+            "title": "Expanding our safeguards on AI research",
+            "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research\nComments URL: https://news.ycombinator.com/item?id=50960304\nPoints: 154\n# Comments: 85",
+            "time": "Sat, 19 Dec 2026 01:45:19 +0000",
+            "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
         },
         {
             "source": "Hacker News",
-            "title": "Mathocalypse Tracker",
-            "summary": "Article URL: https://defensesindepth.bio/mathocalypse-tracker/\nComments URL: https://news.ycombinator.com/item?id=50945279\nPoints: 94\n# Comments: 76",
-            "time": "Fri, 18 Dec 2026 00:33:39 +0000",
-            "url": "https://defensesindepth.bio/mathocalypse-tracker/"
+            "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+            "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html\nComments URL: https://news.ycombinator.com/item?id=50960211\nPoints: 98\n# Comments: 67",
+            "time": "Sat, 19 Dec 2026 01:31:44 +0000",
+            "url": "https://weirdware.io/aurora/cyberpunk-performance.html"
         }
     ]
 }
