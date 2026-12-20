@@ -1,26 +1,26 @@
 {
-    "updated_at": "2026-12-19 12:43:15",
+    "updated_at": "2026-12-20 12:32:13",
     "news": [
         {
             "source": "Hacker News",
-            "title": "Ask HN: How can one help improve open models?",
-            "summary": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?\n\nComments URL: https://news.ycombinator.com/item?id=50960937\nPoints: 62\n# Comments:...",
-            "time": "Sat, 19 Dec 2026 03:07:18 +0000",
-            "url": "https://news.ycombinator.com/item?id=50960937"
+            "title": "AMD's Venice SoC: Navigating the Data Canals",
+            "summary": "Article URL: https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data\nComments URL: https://news.ycombinator.com/item?id=50973175\nPoints: 6\n# Comments: 0",
+            "time": "Sun, 20 Dec 2026 03:36:13 +0000",
+            "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data"
         },
         {
             "source": "Hacker News",
-            "title": "Expanding our safeguards on AI research",
-            "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research\nComments URL: https://news.ycombinator.com/item?id=50960304\nPoints: 154\n# Comments: 85",
-            "time": "Sat, 19 Dec 2026 01:45:19 +0000",
-            "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+            "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+            "summary": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash\nComments URL: https://news.ycombinator.com/item?id=50972876\nPoints: 60\n# Comments: 19",
+            "time": "Sun, 20 Dec 2026 02:44:21 +0000",
+            "url": "https://compute.cheap/models/deepseek-v4-1-flash"
         },
         {
             "source": "Hacker News",
-            "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-            "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html\nComments URL: https://news.ycombinator.com/item?id=50960211\nPoints: 98\n# Comments: 67",
-            "time": "Sat, 19 Dec 2026 01:31:44 +0000",
-            "url": "https://weirdware.io/aurora/cyberpunk-performance.html"
+            "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+            "summary": "Article URL: https://github.com/gianklug/esp-dect\nComments URL: https://news.ycombinator.com/item?id=50972864\nPoints: 15\n# Comments: 0",
+            "time": "Sun, 20 Dec 2026 02:43:03 +0000",
+            "url": "https://github.com/gianklug/esp-dect"
         }
     ]
 }
