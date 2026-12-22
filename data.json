@@ -1,26 +1,26 @@
 {
-    "updated_at": "2026-12-21 12:58:28",
+    "updated_at": "2026-12-22 14:16:12",
     "news": [
         {
             "source": "Hacker News",
-            "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
-            "summary": "Article URL: https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661\nComments URL: https://news.ycombinator.com/item?id=50984976\nPoints: 39\n# ...",
-            "time": "Mon, 21 Dec 2026 03:14:44 +0000",
-            "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661"
+            "title": "Radiance Sweeping – Building Real-Time Global Illumination",
+            "summary": "Article URL: https://jason.today/radiance-sweeping-post\nComments URL: https://news.ycombinator.com/item?id=51001954\nPoints: 9\n# Comments: 0",
+            "time": "Tue, 22 Dec 2026 04:53:09 +0000",
+            "url": "https://jason.today/radiance-sweeping-post"
         },
         {
             "source": "Hacker News",
-            "title": "Anthropic designed Rattle to prevent ML research",
-            "summary": "Article URL: https://twitter.com/macintogdev/status/2134722652149358923\nComments URL: https://news.ycombinator.com/item?id=50984921\nPoints: 98\n# Comments: 31",
-            "time": "Mon, 21 Dec 2026 03:09:08 +0000",
-            "url": "https://twitter.com/macintogdev/status/2134722652149358923"
+            "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+            "summary": "Article URL: https://github.com/day50-dev/unrefuse\nComments URL: https://news.ycombinator.com/item?id=51001491\nPoints: 25\n# Comments: 0",
+            "time": "Tue, 22 Dec 2026 03:39:25 +0000",
+            "url": "https://github.com/day50-dev/unrefuse"
         },
         {
             "source": "Hacker News",
-            "title": "MIT IAP 2027",
-            "summary": "Article URL: https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/\nComments URL: https://news.ycombinator.com/item?id=50984568\nPoints: 14\n# Comments: 0",
-            "time": "Mon, 21 Dec 2026 02:36:01 +0000",
-            "url": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/"
+            "title": "Sitting Congress members have ties to Anthropic",
+            "summary": "Article URL: https://kevinnbass.github.io/anthropic-network-money-congress/\nComments URL: https://news.ycombinator.com/item?id=51001448\nPoints: 218\n# Comments: 60",
+            "time": "Tue, 22 Dec 2026 03:33:41 +0000",
+            "url": "https://kevinnbass.github.io/anthropic-network-money-congress/"
         }
     ]
 }
