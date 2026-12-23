@@ -1,26 +1,26 @@
 {
-    "updated_at": "2026-12-22 14:16:12",
+    "updated_at": "2026-12-23 13:37:48",
     "news": [
         {
             "source": "Hacker News",
-            "title": "Radiance Sweeping – Building Real-Time Global Illumination",
-            "summary": "Article URL: https://jason.today/radiance-sweeping-post\nComments URL: https://news.ycombinator.com/item?id=51001954\nPoints: 9\n# Comments: 0",
-            "time": "Tue, 22 Dec 2026 04:53:09 +0000",
-            "url": "https://jason.today/radiance-sweeping-post"
+            "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+            "summary": "Article URL: https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/\nComments URL: https://news.ycombinator.com/item?id=51018481\nPoints: 6\n# Comme...",
+            "time": "Wed, 23 Dec 2026 04:46:16 +0000",
+            "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/"
         },
         {
             "source": "Hacker News",
-            "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-            "summary": "Article URL: https://github.com/day50-dev/unrefuse\nComments URL: https://news.ycombinator.com/item?id=51001491\nPoints: 25\n# Comments: 0",
-            "time": "Tue, 22 Dec 2026 03:39:25 +0000",
-            "url": "https://github.com/day50-dev/unrefuse"
+            "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+            "summary": "Article URL: https://github.com/utmapp/UTM/releases/tag/v5.0.8\nComments URL: https://news.ycombinator.com/item?id=51018472\nPoints: 12\n# Comments: 0",
+            "time": "Wed, 23 Dec 2026 04:44:21 +0000",
+            "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8"
         },
         {
             "source": "Hacker News",
-            "title": "Sitting Congress members have ties to Anthropic",
-            "summary": "Article URL: https://kevinnbass.github.io/anthropic-network-money-congress/\nComments URL: https://news.ycombinator.com/item?id=51001448\nPoints: 218\n# Comments: 60",
-            "time": "Tue, 22 Dec 2026 03:33:41 +0000",
-            "url": "https://kevinnbass.github.io/anthropic-network-money-congress/"
+            "title": "WLBR is born: help us fund GIMP",
+            "summary": "Article URL: https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/\nComments URL: https://news.ycombinator.com/item?id=51018319\nPoints: 22\n# Comments: 0",
+            "time": "Wed, 23 Dec 2026 04:20:28 +0000",
+            "url": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/"
         }
     ]
 }
