@@ -1,26 +1,26 @@
 {
-    "updated_at": "2026-12-23 13:37:48",
+    "updated_at": "2026-12-24 13:40:47",
     "news": [
         {
             "source": "Hacker News",
-            "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
-            "summary": "Article URL: https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/\nComments URL: https://news.ycombinator.com/item?id=51018481\nPoints: 6\n# Comme...",
-            "time": "Wed, 23 Dec 2026 04:46:16 +0000",
-            "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/"
+            "title": "A sonnet for another machine",
+            "summary": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/\nComments URL: https://news.ycombinator.com/item?id=51032133\nPoints: 254\n# Comments: 244",
+            "time": "Thu, 24 Dec 2026 02:13:48 +0000",
+            "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
         },
         {
             "source": "Hacker News",
-            "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-            "summary": "Article URL: https://github.com/utmapp/UTM/releases/tag/v5.0.8\nComments URL: https://news.ycombinator.com/item?id=51018472\nPoints: 12\n# Comments: 0",
-            "time": "Wed, 23 Dec 2026 04:44:21 +0000",
-            "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8"
+            "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+            "summary": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting.We've opened numerous support tickets and received zero response or explanation. The...",
+            "time": "Thu, 24 Dec 2026 01:38:28 +0000",
+            "url": "https://news.ycombinator.com/item?id=51031812"
         },
         {
             "source": "Hacker News",
-            "title": "WLBR is born: help us fund GIMP",
-            "summary": "Article URL: https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/\nComments URL: https://news.ycombinator.com/item?id=51018319\nPoints: 22\n# Comments: 0",
-            "time": "Wed, 23 Dec 2026 04:20:28 +0000",
-            "url": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/"
+            "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+            "summary": "Article URL: https://nissestyrelsen.dk/en/index.html\nComments URL: https://news.ycombinator.com/item?id=51031398\nPoints: 18\n# Comments: 6",
+            "time": "Thu, 24 Dec 2026 00:50:46 +0000",
+            "url": "https://nissestyrelsen.dk/en/index.html"
         }
     ]
 }
