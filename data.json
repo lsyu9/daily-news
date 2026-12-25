@@ -1,26 +1,26 @@
 {
-    "updated_at": "2026-12-24 13:40:47",
+    "updated_at": "2026-12-25 13:29:36",
     "news": [
         {
             "source": "Hacker News",
-            "title": "A sonnet for another machine",
-            "summary": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/\nComments URL: https://news.ycombinator.com/item?id=51032133\nPoints: 254\n# Comments: 244",
-            "time": "Thu, 24 Dec 2026 02:13:48 +0000",
-            "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+            "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
+            "summary": "Article URL: https://github.com/Ionavel/WPSplinter-askey\nComments URL: https://news.ycombinator.com/item?id=51045685\nPoints: 6\n# Comments: 0",
+            "time": "Fri, 25 Dec 2026 03:09:24 +0000",
+            "url": "https://github.com/Ionavel/WPSplinter-askey"
         },
         {
             "source": "Hacker News",
-            "title": "Warn HN: Vultr server down for 3 days, support unreachable",
-            "summary": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting.We've opened numerous support tickets and received zero response or explanation. The...",
-            "time": "Thu, 24 Dec 2026 01:38:28 +0000",
-            "url": "https://news.ycombinator.com/item?id=51031812"
+            "title": "What's New in Ruby 4.1",
+            "summary": "Article URL: https://nithinbekal.com/posts/ruby-4-1/\nComments URL: https://news.ycombinator.com/item?id=51045612\nPoints: 68\n# Comments: 9",
+            "time": "Fri, 25 Dec 2026 02:58:54 +0000",
+            "url": "https://nithinbekal.com/posts/ruby-4-1/"
         },
         {
             "source": "Hacker News",
-            "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
-            "summary": "Article URL: https://nissestyrelsen.dk/en/index.html\nComments URL: https://news.ycombinator.com/item?id=51031398\nPoints: 18\n# Comments: 6",
-            "time": "Thu, 24 Dec 2026 00:50:46 +0000",
-            "url": "https://nissestyrelsen.dk/en/index.html"
+            "title": "Zerotier Data Security Incident",
+            "summary": "Article URL: https://status.zerotier.com/posts/details/PEAUZTB\nComments URL: https://news.ycombinator.com/item?id=51045551\nPoints: 46\n# Comments: 25",
+            "time": "Fri, 25 Dec 2026 02:49:27 +0000",
+            "url": "https://status.zerotier.com/posts/details/PEAUZTB"
         }
     ]
 }
