@@ -1,26 +1,26 @@
 {
-    "updated_at": "2026-12-25 13:29:36",
+    "updated_at": "2026-12-26 13:26:35",
     "news": [
         {
             "source": "Hacker News",
-            "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
-            "summary": "Article URL: https://github.com/Ionavel/WPSplinter-askey\nComments URL: https://news.ycombinator.com/item?id=51045685\nPoints: 6\n# Comments: 0",
-            "time": "Fri, 25 Dec 2026 03:09:24 +0000",
-            "url": "https://github.com/Ionavel/WPSplinter-askey"
+            "title": "Goodbye, Indie Hacking",
+            "summary": "Article URL: https://www.coryzue.com/writing/the-end-of-an-era/\nComments URL: https://news.ycombinator.com/item?id=51057482\nPoints: 30\n# Comments: 9",
+            "time": "Sat, 26 Dec 2026 04:40:48 +0000",
+            "url": "https://www.coryzue.com/writing/the-end-of-an-era/"
         },
         {
             "source": "Hacker News",
-            "title": "What's New in Ruby 4.1",
-            "summary": "Article URL: https://nithinbekal.com/posts/ruby-4-1/\nComments URL: https://news.ycombinator.com/item?id=51045612\nPoints: 68\n# Comments: 9",
-            "time": "Fri, 25 Dec 2026 02:58:54 +0000",
-            "url": "https://nithinbekal.com/posts/ruby-4-1/"
+            "title": "FTLC is a _fast_ C and C++ compiler",
+            "summary": "Article URL: https://github.com/rysana-os/ftlc\nComments URL: https://news.ycombinator.com/item?id=51056627\nPoints: 7\n# Comments: 1",
+            "time": "Sat, 26 Dec 2026 02:35:56 +0000",
+            "url": "https://github.com/rysana-os/ftlc"
         },
         {
             "source": "Hacker News",
-            "title": "Zerotier Data Security Incident",
-            "summary": "Article URL: https://status.zerotier.com/posts/details/PEAUZTB\nComments URL: https://news.ycombinator.com/item?id=51045551\nPoints: 46\n# Comments: 25",
-            "time": "Fri, 25 Dec 2026 02:49:27 +0000",
-            "url": "https://status.zerotier.com/posts/details/PEAUZTB"
+            "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
+            "summary": "Article URL: https://mindstalk.net/vinge/vinge-sing.html\nComments URL: https://news.ycombinator.com/item?id=51056536\nPoints: 25\n# Comments: 4",
+            "time": "Sat, 26 Dec 2026 02:23:44 +0000",
+            "url": "https://mindstalk.net/vinge/vinge-sing.html"
         }
     ]
 }
