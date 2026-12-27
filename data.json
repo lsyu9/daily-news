@@ -1,26 +1,26 @@
 {
-    "updated_at": "2026-12-26 13:26:35",
+    "updated_at": "2026-12-27 13:14:03",
     "news": [
         {
             "source": "Hacker News",
-            "title": "Goodbye, Indie Hacking",
-            "summary": "Article URL: https://www.coryzue.com/writing/the-end-of-an-era/\nComments URL: https://news.ycombinator.com/item?id=51057482\nPoints: 30\n# Comments: 9",
-            "time": "Sat, 26 Dec 2026 04:40:48 +0000",
-            "url": "https://www.coryzue.com/writing/the-end-of-an-era/"
+            "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+            "summary": "Article URL: https://tianxingwu.github.io/pages/WorldFlow/\nComments URL: https://news.ycombinator.com/item?id=51070392\nPoints: 3\n# Comments: 0",
+            "time": "Sun, 27 Dec 2026 04:36:46 +0000",
+            "url": "https://tianxingwu.github.io/pages/WorldFlow/"
         },
         {
             "source": "Hacker News",
-            "title": "FTLC is a _fast_ C and C++ compiler",
-            "summary": "Article URL: https://github.com/rysana-os/ftlc\nComments URL: https://news.ycombinator.com/item?id=51056627\nPoints: 7\n# Comments: 1",
-            "time": "Sat, 26 Dec 2026 02:35:56 +0000",
-            "url": "https://github.com/rysana-os/ftlc"
+            "title": "New Model Decay",
+            "summary": "Article URL: https://jeremycai.com/writing/new-model-decay\nComments URL: https://news.ycombinator.com/item?id=51070318\nPoints: 7\n# Comments: 2",
+            "time": "Sun, 27 Dec 2026 04:25:33 +0000",
+            "url": "https://jeremycai.com/writing/new-model-decay"
         },
         {
             "source": "Hacker News",
-            "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
-            "summary": "Article URL: https://mindstalk.net/vinge/vinge-sing.html\nComments URL: https://news.ycombinator.com/item?id=51056536\nPoints: 25\n# Comments: 4",
-            "time": "Sat, 26 Dec 2026 02:23:44 +0000",
-            "url": "https://mindstalk.net/vinge/vinge-sing.html"
+            "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+            "summary": "Article URL: https://osaidefense.org/\nComments URL: https://news.ycombinator.com/item?id=51070257\nPoints: 3\n# Comments: 0",
+            "time": "Sun, 27 Dec 2026 04:16:32 +0000",
+            "url": "https://osaidefense.org/"
         }
     ]
 }
