@@ -1,26 +1,26 @@
 {
-    "updated_at": "2026-12-29 14:44:18",
+    "updated_at": "2026-12-30 13:48:40",
     "news": [
         {
             "source": "Hacker News",
-            "title": "AI Is Making Everything Sound the Same",
-            "summary": "Article URL: https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/\nComments URL: https://news.ycombinator.com/item?id=51099528\nPoints: 14\n# Comments: 0",
-            "time": "Tue, 29 Dec 2026 05:47:47 +0000",
-            "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/"
+            "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+            "summary": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072\nComments URL: https://news.ycombinator.com/item?id=51114459\nPoints: 37\n# Comments: 12",
+            "time": "Wed, 30 Dec 2026 04:39:27 +0000",
+            "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
         },
         {
             "source": "Hacker News",
-            "title": "rm -rf /usr (2011)",
-            "summary": "Article URL: https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123\nComments URL: https://news.ycombinator.com/item?id=51099356\nPoints: 39\n# Comments: 5",
-            "time": "Tue, 29 Dec 2026 05:28:12 +0000",
-            "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123"
+            "title": "France's National Assembly website defaced",
+            "summary": "Article URL: https://www.assemblee-nationale.fr/\nComments URL: https://news.ycombinator.com/item?id=51114179\nPoints: 40\n# Comments: 11",
+            "time": "Wed, 30 Dec 2026 04:01:11 +0000",
+            "url": "https://www.assemblee-nationale.fr/"
         },
         {
             "source": "Hacker News",
-            "title": "Every \"rogue AI\" incident was prompted to go rogue",
-            "summary": "Article URL: https://emeraldbook.org/news/dec-2526-2/\nComments URL: https://news.ycombinator.com/item?id=51098769\nPoints: 218\n# Comments: 118",
-            "time": "Tue, 29 Dec 2026 04:13:21 +0000",
-            "url": "https://emeraldbook.org/news/dec-2526-2/"
+            "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+            "summary": "Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026\nComments URL: https://news.ycombinator.com/item?id=51113632\nPoints: 64\n# Comments: 60",
+            "time": "Wed, 30 Dec 2026 02:47:06 +0000",
+            "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026"
         }
     ]
 }
