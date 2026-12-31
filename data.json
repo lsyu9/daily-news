@@ -1,26 +1,26 @@
 {
-    "updated_at": "2026-12-30 13:48:40",
+    "updated_at": "2026-12-31 13:50:31",
     "news": [
         {
             "source": "Hacker News",
-            "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-            "summary": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072\nComments URL: https://news.ycombinator.com/item?id=51114459\nPoints: 37\n# Comments: 12",
-            "time": "Wed, 30 Dec 2026 04:39:27 +0000",
-            "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
+            "title": "Request Your Claude Data",
+            "summary": "Article URL: https://declauding.org/\nComments URL: https://news.ycombinator.com/item?id=51128612\nPoints: 99\n# Comments: 3",
+            "time": "Thu, 31 Dec 2026 04:22:03 +0000",
+            "url": "https://declauding.org/"
         },
         {
             "source": "Hacker News",
-            "title": "France's National Assembly website defaced",
-            "summary": "Article URL: https://www.assemblee-nationale.fr/\nComments URL: https://news.ycombinator.com/item?id=51114179\nPoints: 40\n# Comments: 11",
-            "time": "Wed, 30 Dec 2026 04:01:11 +0000",
-            "url": "https://www.assemblee-nationale.fr/"
+            "title": "We live in a poorly written sci-fi movie",
+            "summary": "Article URL: https://galshaya.com/sci-fi\nComments URL: https://news.ycombinator.com/item?id=51128534\nPoints: 37\n# Comments: 7",
+            "time": "Thu, 31 Dec 2026 04:10:11 +0000",
+            "url": "https://galshaya.com/sci-fi"
         },
         {
             "source": "Hacker News",
-            "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-            "summary": "Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026\nComments URL: https://news.ycombinator.com/item?id=51113632\nPoints: 64\n# Comments: 60",
-            "time": "Wed, 30 Dec 2026 02:47:06 +0000",
-            "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026"
+            "title": "Computer, Please",
+            "summary": "Article URL: https://computerplease.dev/\nComments URL: https://news.ycombinator.com/item?id=51127216\nPoints: 110\n# Comments: 38",
+            "time": "Thu, 31 Dec 2026 01:19:32 +0000",
+            "url": "https://computerplease.dev/"
         }
     ]
 }
