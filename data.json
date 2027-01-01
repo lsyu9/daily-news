@@ -1,26 +1,26 @@
 {
-    "updated_at": "2026-12-31 13:50:31",
+    "updated_at": "2027-01-01 14:13:32",
     "news": [
         {
             "source": "Hacker News",
-            "title": "Request Your Claude Data",
-            "summary": "Article URL: https://declauding.org/\nComments URL: https://news.ycombinator.com/item?id=51128612\nPoints: 99\n# Comments: 3",
-            "time": "Thu, 31 Dec 2026 04:22:03 +0000",
-            "url": "https://declauding.org/"
+            "title": "The Joy of Kintsugi",
+            "summary": "Article URL: https://www.autodidacts.io/the-joy-of-kintsugi/\nComments URL: https://news.ycombinator.com/item?id=51142878\nPoints: 27\n# Comments: 4",
+            "time": "Fri, 01 Jan 2027 04:28:53 +0000",
+            "url": "https://www.autodidacts.io/the-joy-of-kintsugi/"
         },
         {
             "source": "Hacker News",
-            "title": "We live in a poorly written sci-fi movie",
-            "summary": "Article URL: https://galshaya.com/sci-fi\nComments URL: https://news.ycombinator.com/item?id=51128534\nPoints: 37\n# Comments: 7",
-            "time": "Thu, 31 Dec 2026 04:10:11 +0000",
-            "url": "https://galshaya.com/sci-fi"
+            "title": "The Rest Is Noise",
+            "summary": "Article URL: https://blog.coredump.cx/p/the-rest-is-noise\nComments URL: https://news.ycombinator.com/item?id=51141353\nPoints: 19\n# Comments: 3",
+            "time": "Fri, 01 Jan 2027 01:23:40 +0000",
+            "url": "https://blog.coredump.cx/p/the-rest-is-noise"
         },
         {
             "source": "Hacker News",
-            "title": "Computer, Please",
-            "summary": "Article URL: https://computerplease.dev/\nComments URL: https://news.ycombinator.com/item?id=51127216\nPoints: 110\n# Comments: 38",
-            "time": "Thu, 31 Dec 2026 01:19:32 +0000",
-            "url": "https://computerplease.dev/"
+            "title": "Keeping SSH keys off my laptop",
+            "summary": "Article URL: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/\nComments URL: https://news.ycombinator.com/item?id=51141224\nPoints: 58\n# Comments: 13",
+            "time": "Fri, 01 Jan 2027 01:13:03 +0000",
+            "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/"
         }
     ]
 }
